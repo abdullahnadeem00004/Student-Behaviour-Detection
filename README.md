@@ -2,7 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-orange.svg)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A comprehensive deep learning system for detecting student emotions and engagement levels in classroom settings using computer vision and multimodal data analysis. This project leverages the **DIPSEER** (Dataset for In-Person Student Emotion and Engagement Recognition) dataset and implements multiple state-of-the-art CNN architectures for robust behavior classification.
 
@@ -18,6 +17,8 @@ A comprehensive deep learning system for detecting student emotions and engageme
 - [Results](#results)
 - [Technologies Used](#technologies-used)
 - [Contributing](#contributing)
+- [Contact](#contact)
+- [Acknowledgments](#acknowledgments)
 
 ## 🎯 Overview
 
@@ -122,7 +123,7 @@ Lightweight architecture optimized for mobile and edge deployment.
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/Student-Behaviour-Detection.git
+git clone https://github.com/abdullahnadeem00004/Student-Behaviour-Detection.git
 cd Student-Behaviour-Detection
 ```
 
@@ -230,15 +231,7 @@ This project uses the **DIPSEER** dataset:
 
 ## 📈 Results
 
-Performance metrics across all three models:
-
-| Model | Accuracy | Precision | Recall | F1-Score |
-|-------|----------|-----------|--------|----------|
-| Custom CNN | TBD | TBD | TBD | TBD |
-| EfficientNet | TBD | TBD | TBD | TBD |
-| MobileNet | TBD | TBD | TBD | TBD |
-
-*Note: Run the models to populate actual results*
+This project implements three different deep learning architectures for student behavior detection, each with unique strengths:
 
 ### Key Findings:
 - Hybrid models (vision + metadata) outperform vision-only approaches
@@ -273,11 +266,7 @@ Contributions are welcome! Here's how you can help:
 - [ ] Expand to multi-class emotion recognition
 - [ ] Add interpretability visualizations (Grad-CAM)
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📧 Contact
+##  Contact
 
 For questions or collaborations, please open an issue or reach out via GitHub.
 
